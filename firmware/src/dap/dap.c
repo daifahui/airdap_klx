@@ -106,8 +106,8 @@ static uint8_t DAP_Info(uint8_t id, uint8_t *info) {
             length = 0U;
             break;
         case DAP_ID_PRODUCT_FW_VER:
-            length = (uint8_t)(strlen("0.1.0-dev") + 1);
-            memcpy(info, "0.1.0-dev", length);
+            length = (uint8_t)(strlen("0.1.1") + 1);
+            memcpy(info, "0.1.1", length);
             break;
         case DAP_ID_CAPABILITIES:
             info[0] = ((DAP_SWD != 0) ? (1U << 0) : 0U) | ((DAP_JTAG != 0) ? (1U << 1) : 0U) |

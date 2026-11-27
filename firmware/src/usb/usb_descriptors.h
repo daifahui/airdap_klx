@@ -22,7 +22,8 @@
 #define RF_USB_OUT_EP              0x01
 #define RF_USB_IN_EP               0x81
 #define CDC_DATA_IF                (CDC_CONTROL_IF + 1)
-#define DAP_HID_IF                 (USB_HAS_DAP + 0 + 2 * 1)
+#define DAP_HID_IF                 0U
+#define DAP_BULK_IF                3U
 #define DAP_BULK_OUT_EP            0x02U
 #define DAP_BULK_IN_EP             0x83U
 #define DAP_HID_OUT_EP             0x01U
@@ -39,9 +40,9 @@
 #define USB_CONFIG_LENGTH          (USB_BASE_CONFIG_LENGTH + 18 * USB_DFU_ENABLE)
 
 #if BSP_USB_DONGLE
-#define USB_PRODUCT_NAME "AirDAP (Dongle)"
+#define USB_PRODUCT_NAME "AirDAP-D CMSIS-DAP"
 #else
-#define USB_PRODUCT_NAME "AirDAP (Full)"
+#define USB_PRODUCT_NAME "AirDAP CMSIS-DAP"
 #endif
 
 /* One EP0 SETUP owns this descriptor scratch. The next
